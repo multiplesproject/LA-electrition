@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electrician in Los Angeles | Ready Electric Luxury Electrical Services</title>
+  <meta name="description" content="Trusted electrician in Los Angeles for panel upgrades, lighting design, EV chargers and smart home wiring. Premium electrical services for homes and businesses.">
+  <meta name="keywords" content="electrician in los angeles">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://yourdomain.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Electrician in Los Angeles | Ready Electric">
+  <meta property="og:description" content="Premium electrical services in Los Angeles for homes and businesses.">
+  <meta property="og:url" content="https://yourdomain.com/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0b1220;
+      --navy-soft: #121b2e;
+      --navy-card: #172239;
+      --gold: #e0b85c;
+      --gold-light: #f7dc8e;
+      --gold-deep: #a9802e;
+      --ivory: #f5f0e4;
+      --text: #cfd5e2;
+      --muted: #8e98ad;
+      --radius: 18px;
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Manrope', system-ui, sans-serif;
+      font-weight: 300;
+      line-height: 1.85;
+      color: var(--text);
+      background: var(--navy);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--ivory);
+      line-height: 1.2;
+      font-weight: 600;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    .progress {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold-deep), var(--gold), var(--gold-light));
+      z-index: 1000;
+    }
+
+    .topbar {
+      position: fixed;
+      top: 0; width: 100%;
+      padding: 1.1rem 6%;
+      background: rgba(11, 18, 32, 0.75);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(224, 184, 92, 0.18);
+      z-index: 900;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 8rem 6% 5rem;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(224, 184, 92, 0.14), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(224, 184, 92, 0.10), transparent 45%),
+        linear-gradient(160deg, #0b1220 0%, #14203a 60%, #0b1220 100%);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 140%; height: 140%;
+      top: -20%; left: -20%;
+      background: conic-gradient(from 0deg, transparent, rgba(224, 184, 92, 0.07), transparent 30%);
+      animation: spin 26s linear infinite;
+      pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      position: relative;
+      font-size: 0.78rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.4rem;
+      animation: fadeUp 1s ease both;
+    }
+
+    .hero h1 {
+      position: relative;
+      font-size: clamp(2.4rem, 6vw, 4.8rem);
+      max-width: 980px;
+      background: linear-gradient(90deg, var(--gold-deep), var(--gold-light), var(--gold), var(--gold-light), var(--gold-deep));
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: fadeUp 1.2s ease both, shimmer 6s linear infinite;
+    }
+
+    .hero-sub {
+      position: relative;
+      max-width: 660px;
+      margin-top: 1.5rem;
+      font-size: 1.08rem;
+      color: var(--muted);
+      animation: fadeUp 1.4s ease both;
+    }
+
+    .hero-line {
+      position: relative;
+      width: 130px; height: 1px;
+      margin: 2.2rem auto 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      animation: grow 1.6s ease both;
+    }
+
+    .hero-image {
+      position: relative;
+      width: min(1100px, 92%);
+      margin: 3.5rem auto 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(224, 184, 92, 0.22);
+      animation: fadeUp 1.6s ease both;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1100 / 460;
+      object-fit: cover;
+      transition: transform 1.2s ease;
+    }
+
+    .hero-image:hover img { transform: scale(1.04); }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 2rem; left: 50%;
+      width: 1px; height: 56px;
+      background: linear-gradient(var(--gold), transparent);
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+
+    /* Article */
+    main {
+      background: var(--navy);
+      padding: 5rem 6% 6rem;
+    }
+
+    .container { max-width: 860px; margin: 0 auto; }
+
+    article p { font-size: 1.05rem; margin-bottom: 1.4rem; }
+
+    article h2 {
+      font-size: clamp(1.7rem, 3.2vw, 2.3rem);
+      margin: 3.6rem 0 1.2rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid rgba(224, 184, 92, 0.2);
+    }
+
+    article h3 {
+      font-size: 1.4rem;
+      margin: 2.2rem 0 0.8rem;
+      color: var(--gold-light);
+    }
+
+    article ul, article ol { margin: 0 0 1.6rem 1.3rem; }
+    article li { margin-bottom: 0.6rem; padding-left: 0.4rem; }
+    article li::marker { color: var(--gold); }
+    article strong { color: var(--ivory); font-weight: 500; }
+
+    /* The only link on the page */
+    article a {
+      color: var(--gold-light);
+      text-decoration: none;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 2px;
+      transition: color 0.3s ease, border-color 0.3s ease;
+    }
+
+    article a:hover { color: var(--gold); border-color: var(--gold-light); }
+
+    .figure {
+      margin: 3rem 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(224, 184, 92, 0.15);
+      box-shadow: var(--shadow);
+    }
+
+    .figure img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      transition: transform 1s ease;
+    }
+
+    .figure:hover img { transform: scale(1.03); }
+
+    .figure figcaption {
+      padding: 0.9rem 1.2rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: var(--navy-soft);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      margin: 2rem 0 2.5rem;
+    }
+
+    .card {
+      padding: 1.6rem;
+      border-radius: var(--radius);
+      background: var(--navy-card);
+      border: 1px solid rgba(224, 184, 92, 0.15);
+      transition: transform 0.4s ease, border-color 0.4s ease;
+    }
+
+    .card:hover { transform: translateY(-6px); border-color: var(--gold); }
+    .card h3 { margin-top: 0; font-size: 1.25rem; }
+    .card p { font-size: 0.97rem; margin-bottom: 0; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.9s ease, transform 0.9s ease;
+    }
+
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 6%;
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: var(--navy-soft);
+      border-top: 1px solid rgba(224, 184, 92, 0.15);
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes shimmer {
+      from { background-position: 0% center; }
+      to { background-position: 200% center; }
+    }
+    @keyframes grow {
+      from { transform: scaleX(0); opacity: 0; }
+      to { transform: scaleX(1); opacity: 1; }
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+
+    @media (max-width: 640px) {
+      .topbar { padding: 0.9rem 5%; }
+      .hero { padding-top: 7rem; }
+      main { padding: 3.5rem 5% 4rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">Ready Electric</div>
+  </header>
+
+  <section class="hero">
+    <p class="hero-eyebrow">Premium Electrical Services</p>
+    <h1>Electrician in Los Angeles</h1>
+    <p class="hero-sub">Precision wiring, elegant lighting and dependable power for luxury homes, estates and commercial spaces across Los Angeles.</p>
+    <div class="hero-line" aria-hidden="true"></div>
+    <figure class="hero-image">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTAwIDQ2MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJMdXh1cnkgTG9zIEFuZ2VsZXMgaG9tZSBnbG93aW5nIGF0IGR1c2sgd2l0aCBwYWxtIHRyZWVzIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0ic2t5IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGIxMjIwIi8+PHN0b3Agb2Zmc2V0PSIwLjYiIHN0b3AtY29sb3I9IiMyYTIxNDAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNjOTc0MmYiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImdvbGQiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmN2RjOGUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNjNzlhM2MiLz48L2xpbmVhckdyYWRpZW50Pgo8cmFkaWFsR3JhZGllbnQgaWQ9Imdsb3ciIGN4PSIwLjUiIGN5PSIwLjUiIHI9IjAuNSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZkODdhIiBzdG9wLW9wYWNpdHk9IjAuOCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZDg3YSIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD4KPGZpbHRlciBpZD0iYmx1ciIgeD0iLTUwJSIgeT0iLTUwJSIgd2lkdGg9IjIwMCUiIGhlaWdodD0iMjAwJSI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iNiIvPjwvZmlsdGVyPgo8L2RlZnM+CjxyZWN0IHdpZHRoPSIxMTAwIiBoZWlnaHQ9IjQ2MCIgZmlsbD0idXJsKCNza3kpIi8+CjxjaXJjbGUgY3g9IjgwMCIgY3k9IjI1MCIgcj0iODAiIGZpbGw9IiNmNmM0NmIiIG9wYWNpdHk9IjAuNiIgZmlsdGVyPSJ1cmwoI2JsdXIpIi8+CjwhLS0gc2t5bGluZSAtLT4KPGcgZmlsbD0iIzEyMWEyYiI+CjxyZWN0IHg9IjAiIHk9IjMzMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjEzMCIvPjxyZWN0IHg9IjcwIiB5PSIyOTAiIHdpZHRoPSI0OCIgaGVpZ2h0PSIxNzAiLz48cmVjdCB4PSIxMzAiIHk9IjMxMCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjE1MCIvPgo8cmVjdCB4PSIyMTAiIHk9IjI3MCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjE5MCIvPjxyZWN0IHg9IjI2MCIgeT0iMzAwIiB3aWR0aD0iNjAiIGhlaWdodD0iMTYwIi8+PHJlY3QgeD0iMzMwIiB5PSIyNTAiIHdpZHRoPSI1MCIgaGVpZ2h0PSIyMTAiLz4KPHJlY3QgeD0iMzkwIiB5PSIzMjAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxNDAiLz48cmVjdCB4PSI0NzAiIHk9IjI4MCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjE4MCIvPjxyZWN0IHg9IjUyMCIgeT0iMzAwIiB3aWR0aD0iODAiIGhlaWdodD0iMTYwIi8+CjwvZz4KPGcgZmlsbD0iI2ZmZDg3YSIgb3BhY2l0eT0iMC44Ij4KPHJlY3QgeD0iODIiIHk9IjMxMCIgd2lkdGg9IjYiIGhlaWdodD0iOCIvPjxyZWN0IHg9IjEwMCIgeT0iMzQwIiB3aWR0aD0iNiIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iMjIyIiB5PSIyOTAiIHdpZHRoPSI2IiBoZWlnaHQ9IjgiLz48cmVjdCB4PSIzNDIiIHk9IjI3MCIgd2lkdGg9IjYiIGhlaWdodD0iOCIvPjxyZWN0IHg9IjM1NCIgeT0iMzEwIiB3aWR0aD0iNiIgaGVpZ2h0PSI4Ii8+PHJlY3QgeD0iNDgwIiB5PSIzMDAiIHdpZHRoPSI2IiBoZWlnaHQ9IjgiLz48cmVjdCB4PSI1MzYiIHk9IjMzMCIgd2lkdGg9IjYiIGhlaWdodD0iOCIvPgo8L2c+CjwhLS0gbHV4dXJ5IGhvdXNlIC0tPgo8cmVjdCB4PSI2MjAiIHk9IjI1MCIgd2lkdGg9IjQyMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiMxNzFmMzMiLz4KPHJlY3QgeD0iNjAwIiB5PSIyMzAiIHdpZHRoPSI0NjAiIGhlaWdodD0iMjgiIGZpbGw9IiMyMzMwNGQiLz4KPHJlY3QgeD0iNjUwIiB5PSIyOTAiIHdpZHRoPSIxMTAiIGhlaWdodD0iOTAiIGZpbGw9InVybCgjZ29sZCkiIG9wYWNpdHk9IjAuOSIvPgo8cmVjdCB4PSI4MDAiIHk9IjI5MCIgd2lkdGg9IjExMCIgaGVpZ2h0PSI5MCIgZmlsbD0idXJsKCNnb2xkKSIgb3BhY2l0eT0iMC45Ii8+CjxyZWN0IHg9Ijk0MCIgeT0iMjkwIiB3aWR0aD0iODAiIGhlaWdodD0iMTcwIiBmaWxsPSJ1cmwoI2dvbGQpIiBvcGFjaXR5PSIwLjciLz4KPGNpcmNsZSBjeD0iNzA1IiBjeT0iMzM1IiByPSIxMTAiIGZpbGw9InVybCgjZ2xvdykiLz4KPGNpcmNsZSBjeD0iODU1IiBjeT0iMzM1IiByPSIxMTAiIGZpbGw9InVybCgjZ2xvdykiLz4KPCEtLSBwYWxtIHRyZWVzIC0tPgo8bGluZSB4MT0iNTgwIiB5MT0iNDYwIiB4Mj0iNTYwIiB5Mj0iMjAwIiBzdHJva2U9IiMwYTBmMWEiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTU2MCAyMDAgUTUwMCAxNjAgNDUwIDE5MCBNNTYwIDIwMCBRNTIwIDE0MCA1NDAgMTEwIE01NjAgMjAwIFE2MDAgMTUwIDY0MCAxNzAgTTU2MCAyMDAgUTU5MCAyMjAgNjMwIDIwMCIgc3Ryb2tlPSIjMGEwZjFhIiBzdHJva2Utd2lkdGg9IjgiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8bGluZSB4MT0iMTA2MCIgeTE9IjQ2MCIgeDI9IjEwODAiIHkyPSIxNzAiIHN0cm9rZT0iIzBhMGYxYSIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8cGF0aCBkPSJNMTA4MCAxNzAgUTEwMzAgMTQwIDk5MCAxNjUgTTEwODAgMTcwIFExMDUwIDEyMCAxMDcwIDkwIE0xMDgwIDE3MCBRMTEyMCAxMzAgMTEwMCAxMTAiIHN0cm9rZT0iIzBhMGYxYSIgc3Ryb2tlLXdpZHRoPSI4IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPCEtLSBlbGVjdHJpYyBzcGFyayBhY2NlbnQgLS0+Cjxwb2x5bGluZSBwb2ludHM9IjE4MCwxMjAgMjEwLDE2MCAxOTAsMTYwIDIzMCwyMjAiIHN0cm9rZT0iI2Y3ZGM4ZSIgc3Ryb2tlLXdpZHRoPSI1IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbHRlcj0idXJsKCNibHVyKSIgb3BhY2l0eT0iMC45Ii8+Cjxwb2x5bGluZSBwb2ludHM9IjE4MCwxMjAgMjEwLDE2MCAxOTAsMTYwIDIzMCwyMjAiIHN0cm9rZT0iI2ZmZjZkNiIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg=="
+           alt="Illuminated luxury home at dusk with palm trees and a Los Angeles skyline"
+           width="1100" height="460" loading="eager" decoding="async">
+    </figure>
+    <span class="scroll-hint" aria-hidden="true"></span>
+  </section>
+
+  <main>
+    <div class="container">
+      <article>
+
+        <h2 class="reveal">Why Hire an Electrician in Los Angeles Who Understands Premium Work</h2>
+        <p class="reveal">Electrical work in Los Angeles is about much more than keeping the lights on. Homes and businesses across the city depend on safe, reliable power for everything from climate control and home theatres to commercial kitchens and modern office technology. Whether you own a hillside residence in the Hollywood Hills, a townhouse in Santa Monica or a retail space in Downtown, the right electrician in Los Angeles can protect your property, your family and your investment. Choosing a licensed professional who respects both the technical demands and the design goals of a space is the first step toward a result that performs well for years.</p>
+        <p class="reveal">Many people only think about an electrician when something goes wrong, such as a flickering light, a breaker that trips repeatedly or an outlet that feels warm to the touch. Those warning signs deserve prompt attention, but the best electrical experiences come from planning ahead. A skilled team can assess your current system, recommend upgrades that match how you live or work, and carry out the installation with precision. If you want to explore how a dedicated local team approaches premium residential and commercial projects, you can <a href="https://readyelectriclaelectrician.com/">Go Here</a> to learn more about the services available across the Los Angeles area.</p>
+
+        <h2 class="reveal">Electrical Services Built for Los Angeles Homes and Businesses</h2>
+        <p class="reveal">Los Angeles properties vary enormously, from mid-century bungalows with older wiring to newly built estates designed around smart technology. A capable electrician in Los Angeles should be comfortable working across that full range. Common projects include panel upgrades, circuit additions, lighting design, EV charger installation, whole-home surge protection and the integration of smart controls. Each of these services requires a clear understanding of load calculations, local requirements and the specific needs of the people who will live with the finished work.</p>
+
+        <div class="cards">
+          <div class="card reveal">
+            <h3>Panel Upgrades</h3>
+            <p>Modern households and businesses often need more capacity than older panels can safely provide. Upgrades improve safety and prepare your property for future additions.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Lighting Design</h3>
+            <p>Layered lighting with recessed fixtures, dimmers and accent lighting transforms how a room looks and feels at every hour of the day.</p>
+          </div>
+          <div class="card reveal">
+            <h3>EV Charging</h3>
+            <p>Dedicated charging circuits for electric vehicles are installed with proper load management, so your home can charge safely overnight.</p>
+          </div>
+        </div>
+
+        <figure class="figure reveal">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjgwIDcyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJNb2Rlcm4gYnJlYWtlciBwYW5lbCB3aXRoIGxhYmVsbGVkIGNpcmN1aXRzIGFuZCBzdGF0dXMgbGlnaHRzIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0id2FsbCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzFhMjMzOCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBlMTQyNCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZG9vciIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2M5ZDFkZiIvPjxzdG9wIG9mZnNldD0iMC41IiBzdG9wLWNvbG9yPSIjZWVmMmY4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYWFiNGM2Ii8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJnb2xkIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjdkYzhlIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYjk4YTMzIi8+PC9saW5lYXJHcmFkaWVudD4KPGZpbHRlciBpZD0iYmx1ciIgeD0iLTUwJSIgeT0iLTUwJSIgd2lkdGg9IjIwMCUiIGhlaWdodD0iMjAwJSI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iOCIvPjwvZmlsdGVyPgo8L2RlZnM+CjxyZWN0IHdpZHRoPSIxMjgwIiBoZWlnaHQ9IjcyMCIgZmlsbD0idXJsKCN3YWxsKSIvPgo8cmVjdCB4PSIzODAiIHk9IjkwIiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjU2MCIgcng9IjE0IiBmaWxsPSIjMmMzNjQ5Ii8+CjxyZWN0IHg9IjQwNSIgeT0iMTE1IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjUxMCIgcng9IjgiIGZpbGw9InVybCgjZG9vcikiLz4KPCEtLSBicmVha2VyIHJvd3MgLS0+CjxnPgo8cmVjdCB4PSI0NDAiIHk9IjE1MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI0NTAiIHk9IjE1OCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8cmVjdCB4PSI1NjAiIHk9IjE1MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI1NzAiIHk9IjE1OCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8cmVjdCB4PSI2ODAiIHk9IjE1MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI2OTAiIHk9IjE1OCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8cmVjdCB4PSI0NDAiIHk9IjIxMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI0NTAiIHk9IjIxOCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8cmVjdCB4PSI1NjAiIHk9IjIxMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI1NzAiIHk9IjIxOCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8cmVjdCB4PSI2ODAiIHk9IjIxMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI2OTAiIHk9IjIxOCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iIzlhYTZiZCIvPgo8cmVjdCB4PSI0NDAiIHk9IjI3MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI0NTAiIHk9IjI3OCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8cmVjdCB4PSI1NjAiIHk9IjI3MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI1NzAiIHk9IjI3OCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8cmVjdCB4PSI2ODAiIHk9IjI3MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI2OTAiIHk9IjI3OCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iIzlhYTZiZCIvPgo8cmVjdCB4PSI0NDAiIHk9IjMzMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI0NTAiIHk9IjMzOCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8cmVjdCB4PSI1NjAiIHk9IjMzMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI1NzAiIHk9IjMzOCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8cmVjdCB4PSI2ODAiIHk9IjMzMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiMyNjMwNGEiLz48cmVjdCB4PSI2OTAiIHk9IjMzOCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2Y3ZGM4ZSIvPgo8L2c+CjwhLS0gbWFpbiBicmVha2VyIC0tPgo8cmVjdCB4PSI0NDAiIHk9IjQwMCIgd2lkdGg9IjM0MCIgaGVpZ2h0PSI2MCIgcng9IjgiIGZpbGw9InVybCgjZ29sZCkiLz4KPHRleHQgeD0iNjEwIiB5PSI0MzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCBzZXJpZiIgZm9udC1zaXplPSIyNCIgZmlsbD0iIzJiMjExMCI+TUFJTiAyMDBBPC90ZXh0Pgo8IS0tIHN0YXR1cyBsaWdodHMgLS0+CjxjaXJjbGUgY3g9IjQ0MCIgY3k9IjUyMCIgcj0iMTIiIGZpbGw9IiM3ZmUwYTgiLz48Y2lyY2xlIGN4PSI0ODAiIGN5PSI1MjAiIHI9IjEyIiBmaWxsPSIjN2ZlMGE4Ii8+PGNpcmNsZSBjeD0iNTIwIiBjeT0iNTIwIiByPSIxMiIgZmlsbD0iI2Y3ZGM4ZSIvPgo8Y2lyY2xlIGN4PSI0NDAiIGN5PSI1MjAiIHI9IjI4IiBmaWxsPSIjN2ZlMGE4IiBvcGFjaXR5PSIwLjQiIGZpbHRlcj0idXJsKCNibHVyKSIvPgo8Y2lyY2xlIGN4PSI0ODAiIGN5PSI1MjAiIHI9IjI4IiBmaWxsPSIjN2ZlMGE4IiBvcGFjaXR5PSIwLjQiIGZpbHRlcj0idXJsKCNibHVyKSIvPgo8Y2lyY2xlIGN4PSI1MjAiIGN5PSI1MjAiIHI9IjI4IiBmaWxsPSIjZjdkYzhlIiBvcGFjaXR5PSIwLjQiIGZpbHRlcj0idXJsKCNibHVyKSIvPgo8IS0tIGxhYmVsIGNhcmQgLS0+CjxyZWN0IHg9IjQ0MCIgeT0iNTYwIiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjUwIiByeD0iNiIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC44Ii8+CjxsaW5lIHgxPSI0NjAiIHkxPSI1ODUiIHgyPSI3NjAiIHkyPSI1ODUiIHN0cm9rZT0iIzhhOTNhNiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjwhLS0gZ29sZCBhY2NlbnQgbGluZSAtLT4KPHJlY3QgeD0iMTAwIiB5PSIxNTAiIHdpZHRoPSIyMDAiIGhlaWdodD0iNiIgcng9IjMiIGZpbGw9InVybCgjZ29sZCkiIG9wYWNpdHk9IjAuOCIvPgo8cmVjdCB4PSIxMDAiIHk9IjE3MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI0IiByeD0iMiIgZmlsbD0iI2Y3ZGM4ZSIgb3BhY2l0eT0iMC41Ii8+Cjwvc3ZnPgo="
+               alt="Modern breaker panel with labelled circuits, status lights and a main breaker"
+               width="1280" height="720" loading="lazy" decoding="async">
+          <figcaption>A well-organised, clearly labelled breaker panel makes future maintenance safer and faster.</figcaption>
+        </figure>
+
+        <h3 class="reveal">Panel Upgrades and Load Planning</h3>
+        <p class="reveal">Your electrical panel is the heart of your property. Over time, new appliances, home offices, pool equipment and electric vehicles can push an older panel beyond its comfortable limits. Signs that an upgrade may be needed include frequent breaker trips, dimming lights when large appliances start, or a panel that feels warm. A thorough electrician will calculate your actual demand, recommend a panel size that leaves room to grow, and organise every circuit with clear labels so that future work is simpler and safer.</p>
+
+        <h3 class="reveal">Lighting Design for Luxury Interiors</h3>
+        <p class="reveal">Great lighting is layered. Ambient light creates a comfortable base, task lighting supports work and reading, and accent lighting highlights artwork, architecture and textures. Recessed fixtures provide a clean ceiling line, while pendant and wall sconces add personality. Dimmers and smart controls let you shift the mood of a room at the touch of a button or with a voice command. Because lighting touches almost every part of a home, it works best when it is planned alongside the interior design rather than added as an afterthought.</p>
+
+        <figure class="figure reveal">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjgwIDcyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJMdXh1cnkgbGl2aW5nIHJvb20gd2l0aCB3YXJtIHJlY2Vzc2VkIGxpZ2h0aW5nIGFuZCBhIHNtYXJ0IGRpbW1lciI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9IndhbGwiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMxYjI0MzgiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMDE3MjgiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImZsb29yIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjM2EzMDI2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTcxMjBjIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJzb2ZhIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjOGQ3YTVlIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNGU0MjMyIi8+PC9saW5lYXJHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJwb29sIiBjeD0iMC41IiBjeT0iMC41IiByPSIwLjUiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZDg3YSIgc3RvcC1vcGFjaXR5PSIwLjU1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZkODdhIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50Pgo8ZmlsdGVyIGlkPSJibHVyIiB4PSItNTAlIiB5PSItNTAlIiB3aWR0aD0iMjAwJSIgaGVpZ2h0PSIyMDAlIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxMCIvPjwvZmlsdGVyPgo8L2RlZnM+CjxyZWN0IHdpZHRoPSIxMjgwIiBoZWlnaHQ9IjUyMCIgZmlsbD0idXJsKCN3YWxsKSIvPgo8cmVjdCB5PSI1MjAiIHdpZHRoPSIxMjgwIiBoZWlnaHQ9IjIwMCIgZmlsbD0idXJsKCNmbG9vcikiLz4KPCEtLSByZWNlc3NlZCBjZWlsaW5nIGxpZ2h0cyAtLT4KPGcgZmlsbD0iI2ZmZTdhNiI+CjxlbGxpcHNlIGN4PSIyNjAiIGN5PSI2MCIgcng9IjI2IiByeT0iOCIvPjxlbGxpcHNlIGN4PSI2NDAiIGN5PSI2MCIgcng9IjI2IiByeT0iOCIvPjxlbGxpcHNlIGN4PSIxMDIwIiBjeT0iNjAiIHJ4PSIyNiIgcnk9IjgiLz4KPC9nPgo8ZWxsaXBzZSBjeD0iMjYwIiBjeT0iMjYwIiByeD0iMjYwIiByeT0iMjAwIiBmaWxsPSJ1cmwoI3Bvb2wpIiBmaWx0ZXI9InVybCgjYmx1cikiLz4KPGVsbGlwc2UgY3g9IjY0MCIgY3k9IjI2MCIgcng9IjI2MCIgcnk9IjIwMCIgZmlsbD0idXJsKCNwb29sKSIgZmlsdGVyPSJ1cmwoI2JsdXIpIi8+CjxlbGxpcHNlIGN4PSIxMDIwIiBjeT0iMjYwIiByeD0iMjYwIiByeT0iMjAwIiBmaWxsPSJ1cmwoI3Bvb2wpIiBmaWx0ZXI9InVybCgjYmx1cikiLz4KPCEtLSBhcnQgLS0+CjxyZWN0IHg9Ijg2MCIgeT0iMTMwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzJlMmIzMCIvPgo8cmVjdCB4PSI4NzYiIHk9IjE0NiIgd2lkdGg9IjI2OCIgaGVpZ2h0PSIxNjgiIGZpbGw9IiNlYWRjYjkiLz4KPHBhdGggZD0iTTg3NiAyNjAgUTEwMDAgMjAwIDExNDQgMjUwIEwxMTQ0IDMxNCBMODc2IDMxNCBaIiBmaWxsPSIjYjA4ZDU4Ii8+CjwhLS0gc29mYSAtLT4KPGVsbGlwc2UgY3g9IjUyMCIgY3k9IjY0MCIgcng9IjM4MCIgcnk9IjIyIiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIwLjQiIGZpbHRlcj0idXJsKCNibHVyKSIvPgo8cmVjdCB4PSIyNjAiIHk9IjQzMCIgd2lkdGg9IjUyMCIgaGVpZ2h0PSIxNTAiIHJ4PSIzNCIgZmlsbD0idXJsKCNzb2ZhKSIvPgo8cmVjdCB4PSIyMzAiIHk9IjQ1MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjEzMCIgcng9IjI4IiBmaWxsPSIjNDMzODJiIi8+CjxyZWN0IHg9Ijc0MCIgeT0iNDUwIiB3aWR0aD0iNzAiIGhlaWdodD0iMTMwIiByeD0iMjgiIGZpbGw9IiM0MzM4MmIiLz4KPHJlY3QgeD0iMjkwIiB5PSIzODAiIHdpZHRoPSI0NjAiIGhlaWdodD0iNzAiIHJ4PSIzMCIgZmlsbD0iIzZlNWY0YSIvPgo8cmVjdCB4PSIzMTAiIHk9IjM5NiIgd2lkdGg9IjE1MCIgaGVpZ2h0PSI1NCIgcng9IjIwIiBmaWxsPSIjYzlhODVlIi8+CjxyZWN0IHg9IjU5MCIgeT0iMzk2IiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjU0IiByeD0iMjAiIGZpbGw9IiM4ZDdhNWUiLz4KPCEtLSBzbWFydCBkaW1tZXIgb24gd2FsbCAtLT4KPHJlY3QgeD0iMTA4MCIgeT0iNDAwIiB3aWR0aD0iOTAiIGhlaWdodD0iMTIwIiByeD0iMTQiIGZpbGw9IiMyZTJiMzAiLz4KPHJlY3QgeD0iMTA5NSIgeT0iNDE1IiB3aWR0aD0iNjAiIGhlaWdodD0iOTAiIHJ4PSIxMCIgZmlsbD0iIzFiMWQyNCIvPgo8cmVjdCB4PSIxMTExIiB5PSI0MjAiIHdpZHRoPSIyOCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSIjZjdkYzhlIiBvcGFjaXR5PSIwLjg1Ii8+CjxjaXJjbGUgY3g9IjExMjUiIGN5PSI0OTIiIHI9IjciIGZpbGw9IiM3ZmUwYTgiLz4KPC9zdmc+Cg=="
+               alt="Luxury living room with warm recessed ceiling lights, a framed artwork and a smart dimmer on the wall"
+               width="1280" height="720" loading="lazy" decoding="async">
+          <figcaption>Layered recessed lighting and smart dimmers create warmth and depth in a luxury living room.</figcaption>
+        </figure>
+
+        <h2 class="reveal">Electrical Safety, Permits and Code Compliance</h2>
+        <p class="reveal">Electrical safety is not optional, and it is one of the main reasons to hire a licensed professional. Wiring that is installed incorrectly can create fire risks, damage sensitive electronics or put occupants in danger. Many electrical upgrades in Los Angeles require permits and inspections, and a reputable electrician will handle the paperwork, coordinate inspections and make sure the finished work meets current safety standards. Ask any electrician you are considering about their license, insurance and experience with projects similar to yours.</p>
+        <p class="reveal">Safety also includes everyday habits. Avoid overloading outlets, use surge protection for sensitive equipment and have any damaged cords or fixtures repaired promptly. If you notice a burning smell, buzzing outlets or sparks, switch off the affected circuit where it is safe to do so and contact a professional right away.</p>
+
+        <h2 class="reveal">Smart Home Wiring and Future-Ready Systems</h2>
+        <p class="reveal">Smart homes are increasingly common across Los Angeles, and wiring is what makes them work reliably. Thoughtful planning can include structured network cabling, smart dimmers, motorised shades, whole-home audio and automated security. Running the right cables during construction or renovation is far easier than retrofitting later. An experienced electrician can coordinate with low-voltage specialists so that power, data and control systems work together smoothly.</p>
+
+        <h2 class="reveal">Commercial Electrical Services in Los Angeles</h2>
+        <p class="reveal">Businesses have different needs from homeowners. Offices, restaurants, boutiques, studios and medical practices require dependable power, emergency lighting, backup planning and minimal disruption to daily operations. Commercial electrical projects are often scheduled outside business hours and must be completed within strict timelines. A team that understands commercial standards can plan the work around your schedule, document every stage and keep your space safe and operational.</p>
+
+        <h2 class="reveal">What to Expect from a Professional Electrical Service</h2>
+        <p class="reveal">A professional engagement begins with a clear conversation about your goals, followed by an inspection of your existing system. You should receive a written scope of work, a transparent estimate and a realistic timeline. During the project, the team should protect your property, keep the work area tidy and explain what they are doing. When the work is complete, you should receive a walkthrough of the new system, labelled documentation and guidance on maintenance.</p>
+
+        <h2 class="reveal">Frequently Asked Questions</h2>
+
+        <h3 class="reveal">How do I know if I need an electrician in Los Angeles?</h3>
+        <p class="reveal">If you notice frequent breaker trips, flickering lights, warm outlets, a burning smell or buzzing sounds, it is wise to have a licensed electrician inspect the system. You should also consult a professional before any major renovation, appliance installation or EV charger project.</p>
+
+        <h3 class="reveal">How long does a typical electrical upgrade take?</h3>
+        <p class="reveal">Simple repairs can be finished in a few hours, while a full panel upgrade or whole-home rewire may take several days or weeks depending on the size and complexity of the property. Your electrician will provide an estimated timeline after assessing the scope of work.</p>
+
+        <h3 class="reveal">Do all electrical projects require permits?</h3>
+        <p class="reveal">Many projects, especially those involving new circuits, panel changes or significant alterations, require permits and inspections. A licensed electrician can confirm the requirements for your specific project and handle the necessary paperwork.</p>
+
+        <h3 class="reveal">Can I get a smart home system installed in an older property?</h3>
+        <p class="reveal">Yes, although the approach depends on the age and condition of the wiring. Many older homes can be upgraded with wireless or low-voltage solutions, while others benefit from targeted rewiring. A site visit will help determine the best option for your property.</p>
+
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; Ready Electric. Premium electrical services in Los Angeles for discerning homes and businesses.</p>
+  </footer>
+
+  <script>
+    const progress = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      progress.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100 + '%';
+    }, { passive: true });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+
+</body>
+</html>
