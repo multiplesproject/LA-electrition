@@ -1,0 +1,29 @@
+# Ready Electric: Electrician in Los Angeles
+
+Single-page SEO landing page targeting the keyword **"electrician in los angeles"**.
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `index.html` | Luxury, animated page with a 1000+ word semantic article and embedded images |
+| `robots.txt` | Allows all crawlers and points to the sitemap |
+| `sitemap.xml` | Lists the page for search engines |
+| `README.md` | This guide |
+
+## Setup
+
+1. Replace `https://yourdomain.com/` in `index.html`, `robots.txt` and `sitemap.xml` with your real domain.
+2. Upload `index.html`, `robots.txt` and `sitemap.xml` to the root of your hosting (for example `public_html/`).
+3. Images are embedded inside `index.html`, so no separate image folder is needed.
+4. Submit `https://yourdomain.com/sitemap.xml` in Google Search Console.
+
+## SEO Notes
+
+- One `<h1>` with the main keyword, followed by semantic `<h2>` and `<h3>` headings.
+- The keyword "electrician in los angeles" appears in the title, meta description, headings, image alt text and body content.
+- The article is over 1000 words and covers services, panel upgrades, lighting, safety, permits, smart homes, commercial work and FAQs.
+- The only outbound link is the "Go Here" anchor in the second paragraph, pointing to `https://readyelectriclaelectrician.com/`.
+- The page contains no phone number and no call button.
+- Images are embedded as SVG, so they load instantly with no external requests.
+- Animations include a shimmer headline, scroll progress bar, fade-in on scroll and hover effects. They are disabled automatically for users who prefer reduced motion.
